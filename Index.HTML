@@ -17,6 +17,33 @@
             <a href="#" class="Botao" title="Teste a vesão demo do TecBoard">Testar versão demo</a>
             <img src="Imgs/Celular-DeskTop.png" alt="2 celulares sobrepostos" class="Img-Celular">
         </section>
+        <section class="Metrics" aria-labelledby="metrics-title">
+            <div class="Metrics-Header">
+                <h2 class="Metrics-Title" id="metrics-title">Métricas recentes da aplicação</h2>
+                <p class="Metrics-Status" id="metrics-status">Carregando métricas...</p>
+            </div>
+            <div class="Metrics-Cards">
+                <div class="Metrics-Card">
+                    <span class="Metrics-Card-Label">CPU</span>
+                    <span class="Metrics-Card-Value" id="stat-cpu">--</span>
+                </div>
+                <div class="Metrics-Card">
+                    <span class="Metrics-Card-Label">Memória</span>
+                    <span class="Metrics-Card-Value" id="stat-memory">--</span>
+                </div>
+                <div class="Metrics-Card">
+                    <span class="Metrics-Card-Label">Tempo de resposta</span>
+                    <span class="Metrics-Card-Value" id="stat-response">--</span>
+                </div>
+            </div>
+            <div class="Metrics-Chart-Wrapper">
+                <canvas id="metrics-chart" aria-label="Gráfico de métricas recentes: CPU, memória e tempo de resposta" role="img"></canvas>
+            </div>
+            <button type="button" class="Metrics-Refresh" id="metrics-refresh">Atualizar agora</button>
+        </section>
     </main>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+    <script src="mockApi.js"></script>
+    <script src="metrics.js"></script>
 </body>
 </html>
